@@ -1,0 +1,14 @@
+{
+ "versao": "1.0.0",
+ "data": "2026-12-29",
+ "novidades": [
+  "O MK Hub agora se atualiza por aqui: ele avisa quando há versão nova e você só clica em Instalar",
+  "Dá para voltar para uma versão anterior em Outras versões",
+  "A chave do YouTube saiu de dentro do programa e fica só no seu computador"
+ ],
+ "arquivo": "MK-Hub-1.0.0.exe.gz",
+ "sha256": "fe3686b7d59103ca2aaa972e0d191c9f4b95793619a5285e58448c529d7f335d",
+ "tamanho": 16273408,
+ "pacote": 9342630,
+ "anteriores": []
+}
