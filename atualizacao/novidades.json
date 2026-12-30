@@ -1,14 +1,28 @@
 {
- "versao": "1.0.2",
- "data": "2026-12-29",
+ "versao": "1.0.3",
+ "data": "2026-12-30",
  "novidades": [
-  "Janela de novidades: depois de cada atualização, o MK Hub mostra o que mudou"
+  "Granadas no mapa: gire a bolinha na ponta do jogador para escolher para onde ele olha, na saída e na chegada",
+  "Campos de número: clicar não seleciona mais tudo, e a seleção aparece bem",
+  "Banner do sorteio: feito pelo Chrome, sem Blender, umas 5 vezes mais rápido",
+  "Decupagem: também ouve o time e não corta a resposta"
  ],
- "arquivo": "MK-Hub-1.0.2.exe.gz",
- "sha256": "dae986d1736ac0ceae6a00fa9d5bca000f8c61d876149821bae7227aacf0613b",
- "tamanho": 16279552,
- "pacote": 9350584,
+ "arquivo": "MK-Hub-1.0.3.exe.gz",
+ "sha256": "26bb3b5fadc6b501d3b627e0d4fb9f9855d8ebbf5a20f6d82e79d47bb5e218aa",
+ "tamanho": 16283136,
+ "pacote": 9354424,
  "anteriores": [
+  {
+   "versao": "1.0.2",
+   "data": "2026-12-29",
+   "novidades": [
+    "Janela de novidades: depois de cada atualização, o MK Hub mostra o que mudou"
+   ],
+   "arquivo": "MK-Hub-1.0.2.exe.gz",
+   "sha256": "dae986d1736ac0ceae6a00fa9d5bca000f8c61d876149821bae7227aacf0613b",
+   "tamanho": 16279552,
+   "pacote": 9350584
+  },
   {
    "versao": "1.0.1",
    "data": "2026-12-29",
