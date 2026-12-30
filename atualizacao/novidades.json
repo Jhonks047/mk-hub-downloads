@@ -1,17 +1,30 @@
 {
- "versao": "1.0.3",
+ "versao": "1.0.4",
  "data": "2026-12-30",
  "novidades": [
-  "Granadas no mapa: gire a bolinha na ponta do jogador para escolher para onde ele olha, na saída e na chegada",
-  "Campos de número: clicar não seleciona mais tudo, e a seleção aparece bem",
-  "Banner do sorteio: feito pelo Chrome, sem Blender, umas 5 vezes mais rápido",
-  "Decupagem: também ouve o time e não corta a resposta"
+  "Decupagem: batalha e caixa no site ficam inteiras, com todas as rodadas, mesmo sem fala",
+  "Kills: aparecem na hora certa mesmo com o céu claro atrás, na Decupagem e nos Destaques",
+  "Transições: tela final do CSR com um clique, com a música entrando antes"
  ],
- "arquivo": "MK-Hub-1.0.3.exe.gz",
- "sha256": "26bb3b5fadc6b501d3b627e0d4fb9f9855d8ebbf5a20f6d82e79d47bb5e218aa",
- "tamanho": 16283136,
- "pacote": 9354424,
+ "arquivo": "MK-Hub-1.0.4.exe.gz",
+ "sha256": "7664ff40866cccca97bd2d5a16bbd1340bcb03cbfd189700756d89b0e608996b",
+ "tamanho": 16283648,
+ "pacote": 9354566,
  "anteriores": [
+  {
+   "versao": "1.0.3",
+   "data": "2026-12-30",
+   "novidades": [
+    "Granadas no mapa: gire a bolinha na ponta do jogador para escolher para onde ele olha, na saída e na chegada",
+    "Campos de número: clicar não seleciona mais tudo, e a seleção aparece bem",
+    "Banner do sorteio: feito pelo Chrome, sem Blender, umas 5 vezes mais rápido",
+    "Decupagem: também ouve o time e não corta a resposta"
+   ],
+   "arquivo": "MK-Hub-1.0.3.exe.gz",
+   "sha256": "26bb3b5fadc6b501d3b627e0d4fb9f9855d8ebbf5a20f6d82e79d47bb5e218aa",
+   "tamanho": 16283136,
+   "pacote": 9354424
+  },
   {
    "versao": "1.0.2",
    "data": "2026-12-29",
