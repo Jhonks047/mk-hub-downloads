@@ -1,16 +1,28 @@
 {
- "versao": "1.0.4",
+ "versao": "1.0.5",
  "data": "2026-12-30",
  "novidades": [
-  "Decupagem: batalha e caixa no site ficam inteiras, com todas as rodadas, mesmo sem fala",
-  "Kills: aparecem na hora certa mesmo com o céu claro atrás, na Decupagem e nos Destaques",
-  "Transições: tela final do CSR com um clique, com a música entrando antes"
+  "Animações: card novo Mensagem do chat, com o chat do CS2 no meio da tela em fundo transparente. Você digita o nome e o texto e vê a prévia na hora",
+  "Dá para pôr até 4 respostas, escolher TR ou CT, a cor da bolinha e se a pessoa estava morta; o tempo se ajusta ao tamanho do texto"
  ],
- "arquivo": "MK-Hub-1.0.4.exe.gz",
- "sha256": "7664ff40866cccca97bd2d5a16bbd1340bcb03cbfd189700756d89b0e608996b",
- "tamanho": 16283648,
- "pacote": 9354566,
+ "arquivo": "MK-Hub-1.0.5.exe.gz",
+ "sha256": "f749aa7b2e874a5f7dbf41b3fde9dd2bfb2622bfb8defeb5d2340f9b5e08fb2f",
+ "tamanho": 16444416,
+ "pacote": 9515172,
  "anteriores": [
+  {
+   "versao": "1.0.4",
+   "data": "2026-12-30",
+   "novidades": [
+    "Decupagem: batalha e caixa no site ficam inteiras, com todas as rodadas, mesmo sem fala",
+    "Kills: aparecem na hora certa mesmo com o céu claro atrás, na Decupagem e nos Destaques",
+    "Transições: tela final do CSR com um clique, com a música entrando antes"
+   ],
+   "arquivo": "MK-Hub-1.0.4.exe.gz",
+   "sha256": "7664ff40866cccca97bd2d5a16bbd1340bcb03cbfd189700756d89b0e608996b",
+   "tamanho": 16283648,
+   "pacote": 9354566
+  },
   {
    "versao": "1.0.3",
    "data": "2026-12-30",
