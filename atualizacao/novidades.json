@@ -1,15 +1,28 @@
 {
- "versao": "1.0.5",
+ "versao": "1.0.6",
  "data": "2026-12-30",
  "novidades": [
-  "Animações: card novo Mensagem do chat, com o chat do CS2 no meio da tela em fundo transparente. Você digita o nome e o texto e vê a prévia na hora",
-  "Dá para pôr até 4 respostas, escolher TR ou CT, a cor da bolinha e se a pessoa estava morta; o tempo se ajusta ao tamanho do texto"
+  "Placar 3D no Rank e no Saldo: feito pelo Chrome, sem Blender, pronto em cerca de meio minuto",
+  "Contorno de luz novo no Placar 3D: mostra quanto falta para a próxima cor, só fecha na promoção e apaga na queda; no saldo, cresce com a contagem",
+  "Placar 3D: corrigida a trava que às vezes acontecia na hora de juntar o som"
  ],
- "arquivo": "MK-Hub-1.0.5.exe.gz",
- "sha256": "f749aa7b2e874a5f7dbf41b3fde9dd2bfb2622bfb8defeb5d2340f9b5e08fb2f",
+ "arquivo": "MK-Hub-1.0.6.exe.gz",
+ "sha256": "a6063134cc43359e7e2db1a1b13004665dc61de0d4305d8b7e67d42533c362ec",
  "tamanho": 16444416,
- "pacote": 9515172,
+ "pacote": 9514931,
  "anteriores": [
+  {
+   "versao": "1.0.5",
+   "data": "2026-12-30",
+   "novidades": [
+    "Animações: card novo Mensagem do chat, com o chat do CS2 no meio da tela em fundo transparente. Você digita o nome e o texto e vê a prévia na hora",
+    "Dá para pôr até 4 respostas, escolher TR ou CT, a cor da bolinha e se a pessoa estava morta; o tempo se ajusta ao tamanho do texto"
+   ],
+   "arquivo": "MK-Hub-1.0.5.exe.gz",
+   "sha256": "f749aa7b2e874a5f7dbf41b3fde9dd2bfb2622bfb8defeb5d2340f9b5e08fb2f",
+   "tamanho": 16444416,
+   "pacote": 9515172
+  },
   {
    "versao": "1.0.4",
    "data": "2026-12-30",
